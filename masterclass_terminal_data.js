@@ -1,6 +1,6 @@
 window.MK_MASTERCLASS_SEED={
-  "version": "1.0.63",
-  "updated": "2026-11-27",
+  "version": "1.0.64",
+  "updated": "2026-11-30",
   "equityTarget": "28–35 aktier",
   "fundPlan": "ETF:er och fonder väljs senare som kompletterande delar av utdelningsmotorn.",
   "companies": [
@@ -1370,6 +1370,55 @@ window.MK_MASTERCLASS_SEED={
       "sell": "Fundamental försämring i affärsmodell, balansräkning, förtroende eller utdelningsförmåga."
     },
     {
+      "name": "Halma",
+      "country": "United Kingdom",
+      "flag": "🇬🇧",
+      "ticker": "HLMA",
+      "sector": "Specialiserad teknik / säkerhet / hälsa / miljö",
+      "score": 95.9,
+      "tier": "Tier S",
+      "quality_tier": "S",
+      "tier_status": "Föreslagen",
+      "portfolio_eligible": true,
+      "dividend_gate": "PASS",
+      "manifest": "PASS",
+      "owner_test": "3/3 PASS",
+      "reference": true,
+      "quality_reference": true,
+      "portfolio_reference": true,
+      "s_core": false,
+      "s_core_candidate": true,
+      "pillar": "Ej fastställd",
+      "proposed_pillar": "Industrimotorn",
+      "dividend": "Ordinarie utdelning två gånger per år; 47 år i följd med minst 5 % årlig höjning. Helårsutdelning 2025/26 24,74p; interim 2026/27 10,30p (+7 %). Utbetald utdelning 89,7 MGBP, finansieringsjusterat FCF 357,8 MGBP, utdelningsandel 25,1 %, täckning 3,99×.",
+      "role": "Mission-Critical Technology & Dividend Growth Compounder",
+      "why": "Samhällsviktiga tekniska nischmarknader, regulatoriska barriärer, decentraliserat entreprenörskap och uthållig utdelningstillväxt. Justerad ROTIC 15,0 % 2024/25, 16,2 % 2025/26 och 17,3 % september 2026; egen beräkning med rapporterad nettovinst och samma kapitalbas 12,5 respektive 14,0 %, ej skuldneutralt ROIC. FCF 2025/26 409,6 MGBP, finansieringsjusterat 357,8 MGBP. Nettoskuld inklusive leasing 966,1 MGBP, rapporterad skuldkvot 1,26×, intern referens 2×, avtalsgräns 3,5×. Ingen etablerad negativ skuldspiral identifierad. Förvärv 447 MGBP helår och 516 MGBP senaste halvår (maximala köpeskillingar); Dreampath redovisad köpeskilling 212 MGBP, annualiserad omsättning 14,4 MGBP, illustrativ initial nettovinstavkastning 1,8 %, ej ROIC. Goodwill 1 705,2 MGBP september 2026. Organisk tillväxt 13,1 % exklusive tidigare engångspost, illustrativt normaliserad till 8,1 % vid 7 % fotoniktillväxt. Risker: förvärvspremier, skuld, goodwill, fotonikcykler, återkommande resultatjusteringar och portföljöverlappning. Quality Reference: Decentralised Mission-Critical Technology Compounder. Stark S-Core-kandidat, ej fastställd. Fundamental analytikerbedömning, inte formell manualcertifiering.",
+      "sell": "Obligatorisk omprövning vid strukturellt försvagad konkurrenskraft i nischföretagen; förvärv döljer återkommande organisk stagnation; förlust av specialistkompetens, kundförtroende eller tekniska marknadspositioner; varaktigt försämrad ekonomisk kapitalavkastning; återkommande omotiverade förvärvspremier; uteblivet ekonomiskt värdeskapande i Dreampath; stigande goodwill tillsammans med försämrad kapitalavkastning och återkommande nedskrivningar; strukturellt försämrad kassaflödeskonvertering; stigande skuld utan motsvarande värdeskapande; refinansieringsproblem begränsar nödvändiga investeringar; förlust av decentraliserat entreprenörskap och långsiktig ägarorientering; systematiska interna kontrollproblem eller missvisande redovisning; allvarliga återkommande säkerhets- eller kvalitetsproblem; strukturell konkurrensförsvagning inom fotonik snarare än normal konjunkturvariation; sänkt eller indragen ordinarie utdelning. Omprövning, inte automatisk försäljning.",
+      "criteria_scores": {
+        "Affärsmodell": 9.8,
+        "Hållbarhet 20–30 år": 9.8,
+        "Vallgrav": 9.7,
+        "Intäktskvalitet": 9.5,
+        "Kassaflöde": 9.5,
+        "Kapitalallokering": 9.3,
+        "Ledning / governance": 9.5,
+        "Finansiell styrka": 9.2,
+        "Utdelningskultur": 9.9,
+        "Framtidsutsikter": 9.7
+      },
+      "analysis_date": "2026-11-30",
+      "verification_pending": [
+        "Individuell ekonomisk kapitalavkastning för Dreampath, Pyxis och andra större förvärv",
+        "Fullständig flerårig skuldneutral och förvärvsjusterad ROIC-serie",
+        "Samtliga låneförfall, räntesatser och framtida villkorade köpeskillingar",
+        "Fullständig verifiering av ledningens ersättningsprogram och incitamentsstruktur",
+        "Normaliserad långsiktig intjäning inom fotonik",
+        "Slutlig jämförelse med övriga decentraliserade kvalitetsbolag",
+        "Värdering, säkerhetsmarginal och köpzoner"
+      ],
+      "rank": 96
+    },
+    {
       "name": "Marsh McLennan",
       "ticker": "MRSH",
       "country": "USA",
@@ -1406,7 +1455,7 @@ window.MK_MASTERCLASS_SEED={
         "Framtidsutsikter": 9.7
       },
       "analysis_date": "2026-11-27",
-      "rank": 96
+      "rank": 97
     },
     {
       "name": "Ferrari",
@@ -1453,10 +1502,10 @@ window.MK_MASTERCLASS_SEED={
         "Ekonomisk avkastning på elektriska modeller när tillräcklig historik finns",
         "Värderingsbaserad prövning av kapitalåterköp och framtida köpzoner"
       ],
-      "rank": 97
+      "rank": 98
     },
     {
-      "rank": 98,
+      "rank": 99,
       "name": "ABB",
       "country": "Schweiz",
       "flag": "🇨🇭",
@@ -1470,7 +1519,7 @@ window.MK_MASTERCLASS_SEED={
       "sell": "Fundamental försämring i affärsmodell, balansräkning, förtroende eller utdelningsförmåga."
     },
     {
-      "rank": 99,
+      "rank": 100,
       "name": "Cibus Nordic Real Estate",
       "country": "Sverige",
       "flag": "🇸🇪",
@@ -1519,7 +1568,7 @@ window.MK_MASTERCLASS_SEED={
         "Framtidsutsikter": 9.1
       },
       "analysis_date": "2026-11-27",
-      "rank": 100
+      "rank": 101
     },
     {
       "name": "O'Reilly Automotive",
@@ -1568,15 +1617,10 @@ window.MK_MASTERCLASS_SEED={
         "Ekonomisk värdering av senaste återköp",
         "Harmonisering av poängmetod för bolag utan ordinarie utdelning"
       ],
-      "rank": 101
+      "rank": 102
     }
   ],
   "queue": [
-    {
-      "name": "Halma",
-      "country": "United Kingdom",
-      "flag": "🇬🇧"
-    },
     {
       "name": "Munich Re",
       "country": "Germany",
