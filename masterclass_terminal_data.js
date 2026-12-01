@@ -1,6 +1,6 @@
 window.MK_MASTERCLASS_SEED={
-  "version": "1.0.64",
-  "updated": "2026-11-30",
+  "version": "1.0.65",
+  "updated": "2026-12-01",
   "equityTarget": "28–35 aktier",
   "fundPlan": "ETF:er och fonder väljs senare som kompletterande delar av utdelningsmotorn.",
   "companies": [
@@ -1505,7 +1505,58 @@ window.MK_MASTERCLASS_SEED={
       "rank": 98
     },
     {
-      "rank": 99,
+      "name": "Munich Re",
+      "country": "Germany",
+      "flag": "🇩🇪",
+      "ticker": "MUV2",
+      "isin": "DE0008430026",
+      "sector": "Återförsäkring / primärförsäkring / specialförsäkring",
+      "score": 95.4,
+      "tier": "Tier S",
+      "quality_tier": "S",
+      "tier_status": "Föreslagen",
+      "portfolio_eligible": true,
+      "dividend_gate": "PASS",
+      "manifest": "PASS",
+      "owner_test": "3/3 PASS",
+      "reference": true,
+      "quality_reference": true,
+      "portfolio_reference": true,
+      "s_core": false,
+      "s_core_candidate": true,
+      "pillar": "Ej fastställd",
+      "role": "Global Reinsurance & Dividend Compounder",
+      "dividend_role": "Long-Term Dividend Anchor",
+      "dividend": "Ordinarie årlig utdelning 24,00 EUR för 2025 (+20 %); 50,9 % av EPS, täckning 1,96×. Beslutad total utdelning cirka 3,047 md EUR. Ingen sänkning i verifierad serie 2009–2025; full historik sedan 1969 återstår att verifiera.",
+      "why": "Global riskbärande försäkringskoncern med stark riskprissättning, specialistkompetens, diversifiering genom ERGO, liv- och hälsoåterförsäkring och specialförsäkring samt stark utdelningskultur. Solvens 301 % september 2026; 298 % december 2025. Rapporterad P&C Combined Ratio 73,5 % 2025; normaliserad Q3 2026 82,4 %. P&C-intäkter och tekniskt resultat 9M 2026 minskade 9,0 respektive 15,7 %. Ekonomiskt resultat 2025 cirka 6,2 md EUR mot 9,3 md 2024. Kapitalåterföringsmål över 80 % inklusive återköp; bevaka kapitalgenerering, reservsättning, klimat- och ansvarsrisk, försäkringscykel, ALM och efterställd finansiering. Ingen tydlig negativ skuldspiral identifierad. Quality Reference: Global Risk-Bearing Reinsurance & Capital Compounder. S-Core-kandidat, ej fastställd. Fundamental analytikerbedömning, inte formell manualcertifiering.",
+      "sell": "Obligatorisk omprövning vid strukturellt försämrad riskprissättning; återkommande betydande underskattning av skadereserver; premietillväxt systematiskt prioriterad framför lönsamhet; varaktigt försämrad normaliserad försäkringslönsamhet; solvens under ledningens kapitalmål utan trovärdig återhämtningsplan; återkommande behov av nytt kapital efter försäkringsförluster; skuldökningar som systematiskt finansierar kapitalåterföring; risker som inte längre kan prissättas ekonomiskt; betydande varaktig försämring av kreditvärdighet; strukturellt otillräcklig ekonomisk kapitalgenerering; allvarliga brister i riskstyrning, ledning eller transparens; sänkt eller indragen ordinarie utdelning. Omprövning, inte automatisk försäljning.",
+      "criteria_scores": {
+        "Affärsmodell": 9.8,
+        "Hållbarhet 20–30 år": 9.8,
+        "Vallgrav": 9.6,
+        "Intäktskvalitet": 9.3,
+        "Kassaflöde": 9.2,
+        "Kapitalallokering": 9.3,
+        "Ledning / governance": 9.4,
+        "Finansiell styrka": 9.7,
+        "Utdelningskultur": 9.9,
+        "Framtidsutsikter": 9.4
+      },
+      "analysis_date": "2026-12-01",
+      "verification_pending": [
+        "Fullständig reservtriangelanalys",
+        "Flerårig normaliserad ekonomisk kapitalgenerering och försäkringslönsamhet",
+        "Fullständig koncernövergripande skuldförfallostruktur",
+        "Fördjupad ALM-analys",
+        "Ledningens ersättningsvillkor och incitament",
+        "Verifiering av varje utdelningsår sedan 1969",
+        "Värdeskapande från återköp relativt värdering",
+        "Slutlig jämförelse med Chubb och andra kandidater samt köpzoner"
+      ],
+      "rank": 99
+    },
+    {
+      "rank": 100,
       "name": "ABB",
       "country": "Schweiz",
       "flag": "🇨🇭",
@@ -1519,7 +1570,7 @@ window.MK_MASTERCLASS_SEED={
       "sell": "Fundamental försämring i affärsmodell, balansräkning, förtroende eller utdelningsförmåga."
     },
     {
-      "rank": 100,
+      "rank": 101,
       "name": "Cibus Nordic Real Estate",
       "country": "Sverige",
       "flag": "🇸🇪",
@@ -1568,7 +1619,7 @@ window.MK_MASTERCLASS_SEED={
         "Framtidsutsikter": 9.1
       },
       "analysis_date": "2026-11-27",
-      "rank": 101
+      "rank": 102
     },
     {
       "name": "O'Reilly Automotive",
@@ -1617,15 +1668,10 @@ window.MK_MASTERCLASS_SEED={
         "Ekonomisk värdering av senaste återköp",
         "Harmonisering av poängmetod för bolag utan ordinarie utdelning"
       ],
-      "rank": 102
+      "rank": 103
     }
   ],
   "queue": [
-    {
-      "name": "Munich Re",
-      "country": "Germany",
-      "flag": "🇩🇪"
-    },
     {
       "name": "Rational",
       "country": "Germany",
