@@ -1,5 +1,5 @@
 window.MK_MASTERCLASS_SEED={
-  "version": "1.0.66",
+  "version": "1.0.67",
   "updated": "2026-12-01",
   "equityTarget": "28–35 aktier",
   "fundPlan": "ETF:er och fonder väljs senare som kompletterande delar av utdelningsmotorn.",
@@ -1556,7 +1556,58 @@ window.MK_MASTERCLASS_SEED={
       "rank": 99
     },
     {
-      "rank": 100,
+      "name": "Schindler",
+      "country": "Switzerland",
+      "flag": "🇨🇭",
+      "ticker": "SCHN / SCHP",
+      "sector": "Hissar / rulltrappor / service och modernisering",
+      "score": 95.1,
+      "tier": "Tier S",
+      "quality_tier": "S",
+      "tier_status": "Föreslagen",
+      "portfolio_eligible": true,
+      "dividend_gate": "PASS",
+      "manifest": "PASS",
+      "owner_test": "3/3 PASS",
+      "reference": true,
+      "quality_reference": true,
+      "portfolio_reference": true,
+      "s_core": false,
+      "s_core_candidate": true,
+      "pillar": "Ej fastställd",
+      "proposed_pillar": "Industrimotorn",
+      "role": "Vertical Mobility & Recurring Service Compounder",
+      "dividend": "Årlig ordinarie utdelning 6,00 CHF och extrautdelning 0,80 CHF, utbetalda 30 mars 2026 för 2025. Ordinarie höjning 0 %, total höjning 13,3 %. Ordinarie utdelning 3 till 6 CHF 2017–2026 (utbetalningsår), CAGR cirka 8,0 %, inga ordinarie sänkningar under verifierad period. Ordinarie utdelningsandel 63,3 % av EPS; föreslaget ordinarie totalbelopp 646,8 milj. CHF motsvarar 43,4 % av operativt kassaflöde 2025, täckning 2,30× före investeringar. Helårsbaserad FCF-täckning ej verifierad. Extrautdelning ej garanterad.",
+      "why": "Långlivad installerad produktbas, säkerhetskritiskt underhåll, lokal servicedensitet, teknisk kompetens och modernisering skapar långsiktiga kundrelationer. 81 % av intäkterna 2025 redovisades över tid, inte liktydigt med serviceintäkter. Kvarstående prestationsåtaganden 15,3 mdr CHF mot 16,3 mdr 2024. Nettovinst 2022 föll 25,2 % med bibehållen ordinarie utdelning. EBIT-marginal 2025 12,6 %, 9M 2026 13,5 %. OCF 2025 1490 milj. CHF mot 1595 milj. 2024; exklusive årets rörelsekapitalbidrag 1461 mot 1349 milj. H1 2025 traditionellt FCF 660 milj., leasingjusterat 582 milj. CHF. Nettolikviditet september 2026 3377 milj. CHF mot 3946 vid årsskiftet; negativt rörelsekapital innebär att all likviditet inte är disponibelt överskott. Återköp 653 milj. CHF 2024–2026, genomsnitt cirka 267 CHF över båda värdepappersslagen; ekonomiskt värde ej verifierat. ROE 2025 21 %, ej jämförbart med standardiserad ROIC. Risker: Kina, byggkonjunktur, servicekonkurrens, teknikerbrist, projekt- och garantiåtaganden, ojämn utdelningstillväxt, ägarkoncentration och valuta. SCHN har rösträtt, SCHP saknar rösträtt; slutligt instrumentval ej gjort. Quality Reference: Installed-Base Industrial & Recurring Service Compounder. S-Core-kandidat ja, ej fastställd. Fundamental analytikerbedömning, inte formell manualcertifiering.",
+      "sell": "Obligatorisk omprövning vid strukturell förlust av globala marknadsandelar; varaktigt försämrad retention av servicekontrakt; strukturellt minskande lönsamhet inom serviceverksamheten; försvagning av den lokala serviceorganisationens konkurrenskraft; varaktig oförmåga att rekrytera och behålla kvalificerade tekniker; allvarliga eller återkommande produkt- och säkerhetsproblem; strukturellt försämrad prissättningskraft; återkommande betydande förluster i installationsprojekt; varaktigt försämrad kassaflödeskonvertering; betydande skulduppbyggnad utan motsvarande ekonomiskt värdeskapande; aggressiv kapitalåterföring som försvagar verksamhetens finansiering; strukturellt försämrad kapitalavkastning; allvarliga governanceproblem eller försämrat minoritetsägarskydd; förlust av teknologiskt ledarskap inom service och modernisering; sänkning eller indragning av ordinarie utdelning. Omprövning, inte automatisk försäljning. Tillfällig nedgång i nyinstallationer eller utebliven extrautdelning är inte i sig försäljningsskäl.",
+      "criteria_scores": {
+        "Affärsmodell": 9.8,
+        "Hållbarhet 20–30 år": 9.9,
+        "Vallgrav": 9.7,
+        "Intäktskvalitet": 9.4,
+        "Kassaflöde": 9.3,
+        "Kapitalallokering": 9.2,
+        "Ledning / governance": 9.2,
+        "Finansiell styrka": 9.6,
+        "Utdelningskultur": 9.5,
+        "Framtidsutsikter": 9.5
+      },
+      "analysis_date": "2026-12-01",
+      "verification_pending": [
+        "Serviceverksamhetens exakta ekonomiska omfattning och kundretention",
+        "Fullständigt flerårigt leasingjusterat FCF och ROIC",
+        "Helårsbaserad FCF-utdelningsandel och underhållsinvesteringar",
+        "Projekt-, garanti-, leasing- och pensionsåtaganden samt disponibelt överskottskapital",
+        "Ägarnas röstmakt och ledningens ersättningsvillkor",
+        "Längre utdelningshistorik",
+        "Kapitalmarknadsdagens presentation november 2026",
+        "Fullständig jämförelse med Otis och KONE",
+        "Återköpens ekonomiska värde, instrumentval SCHN/SCHP, värdering och köpzoner"
+      ],
+      "rank": 100
+    },
+    {
+      "rank": 101,
       "name": "ABB",
       "country": "Schweiz",
       "flag": "🇨🇭",
@@ -1570,7 +1621,7 @@ window.MK_MASTERCLASS_SEED={
       "sell": "Fundamental försämring i affärsmodell, balansräkning, förtroende eller utdelningsförmåga."
     },
     {
-      "rank": 101,
+      "rank": 102,
       "name": "Cibus Nordic Real Estate",
       "country": "Sverige",
       "flag": "🇸🇪",
@@ -1633,7 +1684,7 @@ window.MK_MASTERCLASS_SEED={
         "Ledningens ersättningsvillkor och succession",
         "Fundamental aktievärdering och köpzoner"
       ],
-      "rank": 102
+      "rank": 103
     },
     {
       "name": "Zoetis",
@@ -1671,7 +1722,7 @@ window.MK_MASTERCLASS_SEED={
         "Framtidsutsikter": 9.1
       },
       "analysis_date": "2026-11-27",
-      "rank": 103
+      "rank": 104
     },
     {
       "name": "O'Reilly Automotive",
@@ -1720,15 +1771,10 @@ window.MK_MASTERCLASS_SEED={
         "Ekonomisk värdering av senaste återköp",
         "Harmonisering av poängmetod för bolag utan ordinarie utdelning"
       ],
-      "rank": 104
+      "rank": 105
     }
   ],
   "queue": [
-    {
-      "name": "Schindler",
-      "country": "Switzerland",
-      "flag": "🇨🇭"
-    },
     {
       "name": "Straumann",
       "country": "Switzerland",
