@@ -1,5 +1,5 @@
 window.MK_MASTERCLASS_SEED={
-  "version": "1.0.65",
+  "version": "1.0.66",
   "updated": "2026-12-01",
   "equityTarget": "28–35 aktier",
   "fundPlan": "ETF:er och fonder väljs senare som kompletterande delar av utdelningsmotorn.",
@@ -1584,6 +1584,58 @@ window.MK_MASTERCLASS_SEED={
       "sell": "Fundamental försämring i affärsmodell, balansräkning, förtroende eller utdelningsförmåga."
     },
     {
+      "name": "Rational",
+      "country": "Germany",
+      "flag": "🇩🇪",
+      "ticker": "RAA",
+      "isin": "DE0007010803",
+      "sector": "Professionell köksutrustning / industriell matlagningsteknik",
+      "score": 94.7,
+      "tier": "Tier A",
+      "quality_tier": "A",
+      "tier_status": "Föreslagen",
+      "portfolio_eligible": true,
+      "dividend_gate": "PASS",
+      "manifest": "PASS",
+      "manifest_reservation": "Historiska ordinarie utdelningssänkningar 2019 och 2020; obruten utdelningstillväxt uppfylls inte.",
+      "owner_test": "3/3 PASS",
+      "reference": true,
+      "quality_reference": true,
+      "portfolio_reference": true,
+      "s_core": false,
+      "s_core_candidate": false,
+      "pillar": "Ej fastställd",
+      "proposed_pillar": "Industrimotorn",
+      "role": "Professional Cooking Technology & Dividend Growth Compounder",
+      "dividend": "Årlig ordinarie utdelning 16,00 EUR för 2025 (+6,7 %), extrautdelning 4,00 EUR. Ordinarie utdelningsandel 71,7 % av EPS och 83,3 % av finansieringsjusterat FCF; totalt 104,1 % av detta FCF. Ordinarie utdelning sänktes från 9,50 EUR 2018 till 5,70 EUR 2019 och 4,80 EUR 2020 (räkenskapsår). CAGR 2016–2025 cirka 8,0 %. Extrautdelning ej garanterad.",
+      "why": "Globalt nischledarskap inom professionell matlagning, tydlig kundproduktivitet, teknisk specialistkompetens, installerad produktbas, service och organisk tillväxt. ROCE i genomsnitt 37,3 % 2016–2025 enligt analysen; 20 % under 2020 trots omsättningsfall 23 % och EBIT-fall 52 %. Soliditet 77,3 % september 2026; inga bankskulder vid utgången av 2025, likvida medel och depositioner 539,4 milj. EUR. Finansieringsjusterat FCF 2025 218,347 milj. EUR, exklusive erhållna räntor 206,170 milj. EUR. iCombi stod för 87,7 % av omsättningen 9M 2026. Risker: produktkoncentration, investeringscykel, teknisk konkurrens, tullar, hög utdelningsandel, historiska utdelningssänkningar, ägarkoncentration och ej verifierad eftermarknadsandel. Quality Reference: Capital-Efficient Industrial Niche Compounder. S-Core-kandidat nej i nuläget. Fundamental analytikerbedömning, inte formell manualcertifiering.",
+      "sell": "Obligatorisk omprövning vid strukturell förlust av teknologiskt ledarskap; varaktigt minskande marknadsandel; strukturellt försämrad prissättningskraft; bestående försämring av kundernas ekonomiska produktnytta; försvagning av serviceorganisation och kundrelationer; varaktigt minskande kapitalavkastning; återkommande otillräcklig avkastning på produktutveckling; strukturellt försämrad kassaflödeskonvertering; betydande skulduppbyggnad utan motsvarande värdeskapande; kapitalallokering utanför dokumenterad kompetens; allvarliga governanceproblem eller försämrat minoritetsägarskydd; strukturell försvagning av iCombi utan kompenserande motorer; upprepade allvarliga produktkvalitets- eller säkerhetsproblem; sänkt eller indragen ordinarie utdelning. Omprövning, inte automatisk försäljning. Utebliven extrautdelning eller tillfällig konjunkturnedgång är inte i sig försäljningsskäl.",
+      "criteria_scores": {
+        "Affärsmodell": 9.8,
+        "Hållbarhet 20–30 år": 9.7,
+        "Vallgrav": 9.7,
+        "Intäktskvalitet": 9.0,
+        "Kassaflöde": 9.6,
+        "Kapitalallokering": 9.5,
+        "Ledning / governance": 9.4,
+        "Finansiell styrka": 9.9,
+        "Utdelningskultur": 8.6,
+        "Framtidsutsikter": 9.5
+      },
+      "analysis_date": "2026-12-01",
+      "verification_pending": [
+        "Eftermarknadens exakta ekonomiska omfattning",
+        "Flerårigt FoU- och leasingjusterat ROIC",
+        "Underhållsinvesteringar kontra expansionsinvesteringar",
+        "Verkligt disponibelt överskottskapital",
+        "Fullständig struktur för finansiella åtaganden",
+        "Ägarnas röstmakt",
+        "Ledningens ersättningsvillkor och succession",
+        "Fundamental aktievärdering och köpzoner"
+      ],
+      "rank": 102
+    },
+    {
       "name": "Zoetis",
       "country": "USA",
       "flag": "🇺🇸",
@@ -1619,7 +1671,7 @@ window.MK_MASTERCLASS_SEED={
         "Framtidsutsikter": 9.1
       },
       "analysis_date": "2026-11-27",
-      "rank": 102
+      "rank": 103
     },
     {
       "name": "O'Reilly Automotive",
@@ -1668,15 +1720,10 @@ window.MK_MASTERCLASS_SEED={
         "Ekonomisk värdering av senaste återköp",
         "Harmonisering av poängmetod för bolag utan ordinarie utdelning"
       ],
-      "rank": 103
+      "rank": 104
     }
   ],
   "queue": [
-    {
-      "name": "Rational",
-      "country": "Germany",
-      "flag": "🇩🇪"
-    },
     {
       "name": "Schindler",
       "country": "Switzerland",
