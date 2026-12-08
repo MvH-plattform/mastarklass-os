@@ -1,6 +1,6 @@
 window.MK_MASTERCLASS_SEED={
-  "version": "1.0.67",
-  "updated": "2026-12-01",
+  "version": "1.0.68",
+  "updated": "2026-12-08",
   "equityTarget": "28–35 aktier",
   "fundPlan": "ETF:er och fonder väljs senare som kompletterande delar av utdelningsmotorn.",
   "companies": [
@@ -1687,6 +1687,58 @@ window.MK_MASTERCLASS_SEED={
       "rank": 103
     },
     {
+      "name": "Straumann",
+      "country": "Switzerland",
+      "flag": "🇨🇭",
+      "ticker": "STMN",
+      "isin": "CH1175448666",
+      "sector": "Medicinteknik / dentala implantat / digital tandvård",
+      "score": 92.7,
+      "tier": "Tier A",
+      "quality_tier": "A",
+      "tier_status": "Föreslagen",
+      "portfolio_eligible": true,
+      "dividend_gate": "PASS",
+      "manifest": "PASS",
+      "manifest_reservation": "Försämrad kapitalproduktivitet, ökad kapitalbindning och historiskt svag kassaflödesutveckling.",
+      "owner_test": "3/3 PASS",
+      "reference": true,
+      "quality_reference": true,
+      "portfolio_reference": true,
+      "s_core": false,
+      "s_core_candidate": false,
+      "pillar": "Ej fastställd",
+      "role": "Dental Technology & Dividend Growth Compounder",
+      "dividend": "Årlig ordinarie utdelning 1,00 CHF för 2025, utbetald april 2026, +5,3 %. Splitjusterad utdelning 0,40 till 1,00 CHF 2015–2025, CAGR 9,6 %, inga sänkningar och nio höjningar under tio årsintervall. Bibehållen utdelning 2020. Föreslaget totalbelopp 159,5 milj. CHF (precisering från Del 1), 55,0 % av rapporterat FCF 290,2 milj., täckning 1,82×. Rapporterad EPS-baserad andel 44,6 %, Core 33,4 %. Full leasingjusterad täckning ej verifierad.",
+      "why": "Klinisk dokumentation, professionellt förtroende, utbildning, regulatoriska barriärer och integrerade behandlingssystem skapar stark vallgrav. Demografi, implantatpenetration och digitalisering ger strukturell tillväxt. Omsättning 2021–2025 +28,9 %, FCF 440,6 till 290,2 milj. CHF, rapporterad ROCE 43,7 till 30,6 %, rörelsekapital 124 till 426 milj. CHF. IFRS EBIT 2025 549,2 milj., Core 655,5 milj.; justeringar 106,2 milj. inklusive omstruktureringar och juridiska kostnader. H1 2026 FCF 168,6 mot 113,0 milj., capex 74,1 mot 113,0 milj.; förbättring ännu ej bevisat uthållig. Pandemin 2020: EBIT −59,6 %, nettovinst −70 %, FCF +28,5 %, ordinarie utdelning bibehållen. Soliditet H1 2026 58,6 %, rapporterad nettokassa 34,7 milj.; vid utgången av 2025 finansiella skulder inklusive leasing 509,1 milj. mot kassa 475,4 milj. Ingen identifierad negativ skuldspiral. Risker: kinesisk VBP och prispress, konjunkturkänsliga behandlingar, ClearCorrects ej fastställda avkastning, goodwill, kapitalbindning, marginalpress, patientsäkerhet och ledningssuccession. Quality Reference: Clinical Ecosystem & Medical Technology Compounder. S-Core-kandidat nej i nuläget. Fundamental analytikerbedömning, inte formell manualcertifiering.",
+      "sell": "Obligatorisk omprövning vid strukturell förlust av kliniskt eller teknologiskt ledarskap; varaktigt minskande marknadsandelar inom implantat; allvarliga eller återkommande patientsäkerhetsproblem; strukturellt försämrat professionellt kundförtroende; varaktigt försämrad prissättningskraft; fortsatt marginalförsämring utan trovärdig ekonomisk förklaring; omsättningstillväxt som systematiskt inte omsätts i växande ekonomiskt överskott; varaktigt försämrad kassaflödeskonvertering; oproportionerligt växande rörelsekapital; återkommande strategiska investeringar med otillräcklig ekonomisk avkastning; permanent olönsam ortodontiverksamhet som försvagar koncernen; betydande skulduppbyggnad utan motsvarande värdeskapande; allvarliga regulatoriska problem eller brister i produktkvaliteten; ledning som prioriterar omsättningstillväxt framför ekonomiskt aktieägarvärde; sänkning eller indragning av ordinarie utdelning. Omprövning, inte automatisk försäljning. Tillfällig marginalförsämring till följd av rationella kapacitetsinvesteringar är inte i sig försäljningsskäl.",
+      "criteria_scores": {
+        "Affärsmodell": 9.7,
+        "Hållbarhet 20–30 år": 9.7,
+        "Vallgrav": 9.6,
+        "Intäktskvalitet": 9.0,
+        "Kassaflöde": 8.8,
+        "Kapitalallokering": 8.6,
+        "Ledning / governance": 9.0,
+        "Finansiell styrka": 9.2,
+        "Utdelningskultur": 9.6,
+        "Framtidsutsikter": 9.5
+      },
+      "analysis_date": "2026-12-08",
+      "verification_pending": [
+        "Fullständig flerårig leasing- och förvärvsjusterad ROIC",
+        "Owner Earnings och full leasingjusterad utdelningstäckning",
+        "Uppdelning mellan underhålls- och expansionsinvesteringar",
+        "ClearCorrects individuella ekonomiska avkastning",
+        "Skuldstrukturens samtliga förfall",
+        "Kinesisk prissättning och VBP",
+        "Ledningens ersättningsvillkor",
+        "Verifiering av vd-skiftets genomförande",
+        "Aktievärdering, köpzoner och slutlig portföljvikt"
+      ],
+      "rank": 104
+    },
+    {
       "name": "Zoetis",
       "country": "USA",
       "flag": "🇺🇸",
@@ -1722,7 +1774,7 @@ window.MK_MASTERCLASS_SEED={
         "Framtidsutsikter": 9.1
       },
       "analysis_date": "2026-11-27",
-      "rank": 104
+      "rank": 105
     },
     {
       "name": "O'Reilly Automotive",
@@ -1771,15 +1823,10 @@ window.MK_MASTERCLASS_SEED={
         "Ekonomisk värdering av senaste återköp",
         "Harmonisering av poängmetod för bolag utan ordinarie utdelning"
       ],
-      "rank": 105
+      "rank": 106
     }
   ],
   "queue": [
-    {
-      "name": "Straumann",
-      "country": "Switzerland",
-      "flag": "🇨🇭"
-    },
     {
       "name": "Hoya",
       "country": "Japan",
